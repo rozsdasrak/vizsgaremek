@@ -1,0 +1,232 @@
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\obj\Debug\Dealr.csproj.AssemblyReference.cache
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\obj\Debug\Dealr.Frmadatok.resources
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\obj\Debug\Dealr.Frmlogin.resources
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\obj\Debug\Dealr.Properties.Resources.resources
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\obj\Debug\Dealr.csproj.GenerateResource.cache
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\obj\Debug\Dealr.csproj.CoreCompileInputs.cache
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\bin\Debug\Dealr.exe.config
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\bin\Debug\Dealr.exe
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\bin\Debug\Dealr.pdb
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\bin\Debug\BCrypt.Net-Next.dll
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\bin\Debug\Google.Protobuf.dll
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\bin\Debug\K4os.Compression.LZ4.dll
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\bin\Debug\K4os.Hash.xxHash.dll
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\bin\Debug\MySql.Data.dll
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\bin\Debug\System.Buffers.dll
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\bin\Debug\System.IO.Pipelines.dll
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\bin\Debug\System.Memory.dll
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\bin\Debug\ZstdSharp.dll
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\bin\Debug\BCrypt.Net-Next.xml
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\bin\Debug\Google.Protobuf.pdb
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\bin\Debug\Google.Protobuf.xml
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\bin\Debug\K4os.Compression.LZ4.xml
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\bin\Debug\K4os.Compression.LZ4.Streams.xml
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\bin\Debug\K4os.Hash.xxHash.xml
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\bin\Debug\MySql.Data.xml
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\bin\Debug\System.Buffers.xml
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\bin\Debug\System.IO.Pipelines.xml
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\bin\Debug\System.Memory.xml
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\obj\Debug\Dealr.csproj.Up2Date
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\obj\Debug\Dealr.exe
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\obj\Debug\Dealr.pdb
+C:\Users\szasz.kristof\Desktop\dealr_c\Dealr\Dealr\obj\Debug\Dealr.Frmfo.resources
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\Dealr.exe.config
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\Dealr.exe
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\Dealr.pdb
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\BCrypt.Net-Next.dll
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\Google.Protobuf.dll
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\K4os.Compression.LZ4.dll
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\K4os.Hash.xxHash.dll
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\MySql.Data.dll
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Buffers.dll
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.IO.Pipelines.dll
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Memory.dll
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\ZstdSharp.dll
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\BCrypt.Net-Next.xml
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\Google.Protobuf.pdb
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\Google.Protobuf.xml
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\K4os.Compression.LZ4.xml
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\K4os.Compression.LZ4.Streams.xml
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\K4os.Hash.xxHash.xml
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\MySql.Data.xml
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Buffers.xml
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.IO.Pipelines.xml
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Memory.xml
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.csproj.AssemblyReference.cache
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.exe.config
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.Frmfo.resources
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.Frmlogin.resources
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.Properties.Resources.resources
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.csproj.GenerateResource.cache
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.csproj.CoreCompileInputs.cache
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.csproj.Up2Date
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.exe
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.pdb
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.frmugyfel.resources
+C:\Users\Kristóf\Desktop\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.frmhirdetesek.resources
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.csproj.AssemblyReference.cache
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.exe.config
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.Frmfo.resources
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.frmugyfel.resources
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.frmhirdetesek.resources
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.Frmlogin.resources
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.Properties.Resources.resources
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.csproj.GenerateResource.cache
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.csproj.CoreCompileInputs.cache
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.exe
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.pdb
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\Dealr.exe.config
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\Dealr.exe
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\Dealr.pdb
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\BCrypt.Net-Next.dll
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\Google.Protobuf.dll
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\K4os.Compression.LZ4.dll
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\K4os.Hash.xxHash.dll
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\MySql.Data.dll
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Buffers.dll
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.IO.Pipelines.dll
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Memory.dll
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\ZstdSharp.dll
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\BCrypt.Net-Next.xml
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\Google.Protobuf.pdb
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\Google.Protobuf.xml
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\K4os.Compression.LZ4.xml
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\K4os.Compression.LZ4.Streams.xml
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\K4os.Hash.xxHash.xml
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\MySql.Data.xml
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Buffers.xml
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.IO.Pipelines.xml
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Memory.xml
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Kristóf\Downloads\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.csproj.Up2Date
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\Dealr.exe.config
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\Dealr.exe
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\Dealr.pdb
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\BCrypt.Net-Next.dll
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\Google.Protobuf.dll
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\K4os.Compression.LZ4.dll
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\K4os.Hash.xxHash.dll
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\MySql.Data.dll
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Buffers.dll
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.IO.Pipelines.dll
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Memory.dll
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\ZstdSharp.dll
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\BCrypt.Net-Next.xml
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\Google.Protobuf.pdb
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\Google.Protobuf.xml
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\K4os.Compression.LZ4.xml
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\K4os.Compression.LZ4.Streams.xml
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\K4os.Hash.xxHash.xml
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\MySql.Data.xml
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Buffers.xml
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.IO.Pipelines.xml
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Memory.xml
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.csproj.AssemblyReference.cache
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.exe.config
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.Frmfo.resources
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.frmugyfel.resources
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.frmhirdetesek.resources
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.Frmlogin.resources
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.Properties.Resources.resources
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.csproj.GenerateResource.cache
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.csproj.CoreCompileInputs.cache
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.csproj.Up2Date
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.exe
+C:\Users\Kristóf\Desktop\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.pdb
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\Dealr.exe.config
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\Dealr.exe
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\Dealr.pdb
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\BCrypt.Net-Next.dll
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\Google.Protobuf.dll
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\K4os.Compression.LZ4.dll
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\K4os.Hash.xxHash.dll
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\MySql.Data.dll
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Buffers.dll
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.IO.Pipelines.dll
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Memory.dll
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\ZstdSharp.dll
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\BCrypt.Net-Next.xml
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\Google.Protobuf.pdb
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\Google.Protobuf.xml
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\K4os.Compression.LZ4.xml
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\K4os.Compression.LZ4.Streams.xml
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\K4os.Hash.xxHash.xml
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\MySql.Data.xml
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Buffers.xml
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.IO.Pipelines.xml
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Memory.xml
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.csproj.AssemblyReference.cache
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.Frmfo.resources
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.frmugyfel.resources
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.frmhirdetesek.resources
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.Frmlogin.resources
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.Properties.Resources.resources
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.csproj.GenerateResource.cache
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.csproj.CoreCompileInputs.cache
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.csproj.Up2Date
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.exe
+C:\Users\diak.VEREBELY\Downloads\dealr_c 2\dealr_c 1\dealr_c\dealr_c\Dealr\Dealr\obj\Debug\Dealr.pdb

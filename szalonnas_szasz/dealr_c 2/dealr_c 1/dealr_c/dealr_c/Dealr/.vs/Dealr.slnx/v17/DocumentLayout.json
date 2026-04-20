@@ -1,0 +1,186 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Krist\u00F3f\\Desktop\\dealr_c 1\\dealr_c\\dealr_c\\Dealr\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A7291791-8F85-4DD0-A4C9-52FC044DB75D}|Dealr\\Dealr.csproj|c:\\users\\krist\u00F3f\\desktop\\dealr_c 1\\dealr_c\\dealr_c\\dealr\\dealr\\frmhirdetesek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7291791-8F85-4DD0-A4C9-52FC044DB75D}|Dealr\\Dealr.csproj|solutionrelative:dealr\\frmhirdetesek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7291791-8F85-4DD0-A4C9-52FC044DB75D}|Dealr\\Dealr.csproj|C:\\Users\\Krist\u00F3f\\Desktop\\dealr_c 1\\dealr_c\\dealr_c\\Dealr\\dealr\\frmhirdetesek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A7291791-8F85-4DD0-A4C9-52FC044DB75D}|Dealr\\Dealr.csproj|solutionrelative:dealr\\frmhirdetesek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7291791-8F85-4DD0-A4C9-52FC044DB75D}|Dealr\\Dealr.csproj|C:\\Users\\Krist\u00F3f\\Desktop\\dealr_c 1\\dealr_c\\dealr_c\\Dealr\\dealr\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A7291791-8F85-4DD0-A4C9-52FC044DB75D}|Dealr\\Dealr.csproj|solutionrelative:dealr\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7291791-8F85-4DD0-A4C9-52FC044DB75D}|Dealr\\Dealr.csproj|C:\\Users\\Krist\u00F3f\\Desktop\\dealr_c 1\\dealr_c\\dealr_c\\Dealr\\dealr\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7291791-8F85-4DD0-A4C9-52FC044DB75D}|Dealr\\Dealr.csproj|solutionrelative:dealr\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7291791-8F85-4DD0-A4C9-52FC044DB75D}|Dealr\\Dealr.csproj|C:\\Users\\Krist\u00F3f\\Desktop\\dealr_c 1\\dealr_c\\dealr_c\\Dealr\\dealr\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7291791-8F85-4DD0-A4C9-52FC044DB75D}|Dealr\\Dealr.csproj|solutionrelative:dealr\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7291791-8F85-4DD0-A4C9-52FC044DB75D}|Dealr\\Dealr.csproj|C:\\Users\\Krist\u00F3f\\Desktop\\dealr_c 1\\dealr_c\\dealr_c\\Dealr\\dealr\\frmadatok.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7291791-8F85-4DD0-A4C9-52FC044DB75D}|Dealr\\Dealr.csproj|solutionrelative:dealr\\frmadatok.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7291791-8F85-4DD0-A4C9-52FC044DB75D}|Dealr\\Dealr.csproj|C:\\Users\\Krist\u00F3f\\Desktop\\dealr_c 1\\dealr_c\\dealr_c\\Dealr\\dealr\\adatbazis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7291791-8F85-4DD0-A4C9-52FC044DB75D}|Dealr\\Dealr.csproj|solutionrelative:dealr\\adatbazis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7291791-8F85-4DD0-A4C9-52FC044DB75D}|Dealr\\Dealr.csproj|c:\\users\\krist\u00F3f\\desktop\\dealr_c 1\\dealr_c\\dealr_c\\dealr\\dealr\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A7291791-8F85-4DD0-A4C9-52FC044DB75D}|Dealr\\Dealr.csproj|solutionrelative:dealr\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7291791-8F85-4DD0-A4C9-52FC044DB75D}|Dealr\\Dealr.csproj|c:\\users\\krist\u00F3f\\desktop\\dealr_c 1\\dealr_c\\dealr_c\\dealr\\dealr\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7291791-8F85-4DD0-A4C9-52FC044DB75D}|Dealr\\Dealr.csproj|solutionrelative:dealr\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7291791-8F85-4DD0-A4C9-52FC044DB75D}|Dealr\\Dealr.csproj|C:\\Users\\Krist\u00F3f\\Desktop\\dealr_c 1\\dealr_c\\dealr_c\\Dealr\\dealr\\frmadatok.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A7291791-8F85-4DD0-A4C9-52FC044DB75D}|Dealr\\Dealr.csproj|solutionrelative:dealr\\frmadatok.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Frmlogin.cs",
+              "DocumentMoniker": "C:\\Users\\Krist\u00F3f\\Desktop\\dealr_c 1\\dealr_c\\dealr_c\\Dealr\\Dealr\\Frmlogin.cs",
+              "RelativeDocumentMoniker": "Dealr\\Frmlogin.cs",
+              "ToolTip": "C:\\Users\\Krist\u00F3f\\Desktop\\dealr_c 1\\dealr_c\\dealr_c\\Dealr\\Dealr\\Frmlogin.cs",
+              "RelativeToolTip": "Dealr\\Frmlogin.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA1wCYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T14:02:14.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Frmlogin.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Krist\u00F3f\\Desktop\\dealr_c 1\\dealr_c\\dealr_c\\Dealr\\Dealr\\Frmlogin.cs",
+              "RelativeDocumentMoniker": "Dealr\\Frmlogin.cs",
+              "ToolTip": "C:\\Users\\Krist\u00F3f\\Desktop\\dealr_c 1\\dealr_c\\dealr_c\\Dealr\\Dealr\\Frmlogin.cs [Design]",
+              "RelativeToolTip": "Dealr\\Frmlogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T14:02:09.628Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmhirdetesek.cs",
+              "DocumentMoniker": "C:\\Users\\Krist\u00F3f\\Desktop\\dealr_c 1\\dealr_c\\dealr_c\\Dealr\\Dealr\\frmhirdetesek.cs",
+              "RelativeDocumentMoniker": "Dealr\\frmhirdetesek.cs",
+              "ToolTip": "C:\\Users\\Krist\u00F3f\\Desktop\\dealr_c 1\\dealr_c\\dealr_c\\Dealr\\Dealr\\frmhirdetesek.cs",
+              "RelativeToolTip": "Dealr\\frmhirdetesek.cs",
+              "ViewState": "AgIAAEEBAAAAAAAAAIAwwFABAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T12:00:56.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmhirdetesek.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Krist\u00F3f\\Desktop\\dealr_c 1\\dealr_c\\dealr_c\\Dealr\\Dealr\\frmhirdetesek.cs",
+              "RelativeDocumentMoniker": "Dealr\\frmhirdetesek.cs",
+              "ToolTip": "C:\\Users\\Krist\u00F3f\\Desktop\\dealr_c 1\\dealr_c\\dealr_c\\Dealr\\Dealr\\frmhirdetesek.cs [Design]",
+              "RelativeToolTip": "Dealr\\frmhirdetesek.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T11:48:58.029Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Adatbazis.cs",
+              "DocumentMoniker": "C:\\Users\\Krist\u00F3f\\Desktop\\dealr_c 1\\dealr_c\\dealr_c\\Dealr\\Dealr\\Adatbazis.cs",
+              "RelativeDocumentMoniker": "Dealr\\Adatbazis.cs",
+              "ToolTip": "C:\\Users\\Krist\u00F3f\\Desktop\\dealr_c 1\\dealr_c\\dealr_c\\Dealr\\Dealr\\Adatbazis.cs",
+              "RelativeToolTip": "Dealr\\Adatbazis.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAwwBgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T11:09:18.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Frmadatok.cs",
+              "DocumentMoniker": "C:\\Users\\Krist\u00F3f\\Desktop\\dealr_c 1\\dealr_c\\dealr_c\\Dealr\\Dealr\\Frmadatok.cs",
+              "RelativeDocumentMoniker": "Dealr\\Frmadatok.cs",
+              "ToolTip": "C:\\Users\\Krist\u00F3f\\Desktop\\dealr_c 1\\dealr_c\\dealr_c\\Dealr\\Dealr\\Frmadatok.cs",
+              "RelativeToolTip": "Dealr\\Frmadatok.cs",
+              "ViewState": "AgIAAFABAAAAAAAAAAAkwK8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T11:08:12.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Frmadatok.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Krist\u00F3f\\Desktop\\dealr_c 1\\dealr_c\\dealr_c\\Dealr\\Dealr\\Frmadatok.cs",
+              "RelativeDocumentMoniker": "Dealr\\Frmadatok.cs",
+              "ToolTip": "C:\\Users\\Krist\u00F3f\\Desktop\\dealr_c 1\\dealr_c\\dealr_c\\Dealr\\Dealr\\Frmadatok.cs [Design]",
+              "RelativeToolTip": "Dealr\\Frmadatok.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T11:08:08.341Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Krist\u00F3f\\Desktop\\dealr_c 1\\dealr_c\\dealr_c\\Dealr\\Dealr\\Form1.cs",
+              "RelativeDocumentMoniker": "Dealr\\Form1.cs",
+              "ToolTip": "C:\\Users\\Krist\u00F3f\\Desktop\\dealr_c 1\\dealr_c\\dealr_c\\Dealr\\Dealr\\Form1.cs",
+              "RelativeToolTip": "Dealr\\Form1.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAIwDcAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T10:46:49.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Krist\u00F3f\\Desktop\\dealr_c 1\\dealr_c\\dealr_c\\Dealr\\Dealr\\Program.cs",
+              "RelativeDocumentMoniker": "Dealr\\Program.cs",
+              "ToolTip": "C:\\Users\\Krist\u00F3f\\Desktop\\dealr_c 1\\dealr_c\\dealr_c\\Dealr\\Dealr\\Program.cs",
+              "RelativeToolTip": "Dealr\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T10:46:39.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Krist\u00F3f\\Desktop\\dealr_c 1\\dealr_c\\dealr_c\\Dealr\\Dealr\\Form1.cs",
+              "RelativeDocumentMoniker": "Dealr\\Form1.cs",
+              "ToolTip": "C:\\Users\\Krist\u00F3f\\Desktop\\dealr_c 1\\dealr_c\\dealr_c\\Dealr\\Dealr\\Form1.cs [Design]",
+              "RelativeToolTip": "Dealr\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T10:46:37.167Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

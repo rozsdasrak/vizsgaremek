@@ -1,0 +1,119 @@
+.thumb-80 {
+    height: 80px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.thumb-60 {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+}
+
+.thumb-150 {
+    height: 150px;
+    object-fit: cover;
+}
+
+.thumb-200 {
+    height: 200px;
+    object-fit: cover;
+}
+
+.thumb-500-contain {
+    height: 500px;
+    object-fit: contain;
+    background: #f8f9fa;
+}
+
+.placeholder-60 {
+    width: 60px;
+    height: 60px;
+}
+
+.placeholder-80 {
+    height: 80px;
+}
+
+.placeholder-150-rounded {
+    height: 150px;
+    border-radius: 16px 16px 0 0;
+}
+
+.rounded-top-16 {
+    border-radius: 16px 16px 0 0;
+}
+
+.description-prewrap {
+    white-space: pre-wrap;
+}
+
+.dealr-gradient-bg {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.hero-products-bg {
+    background: linear-gradient(180deg, #ffffff 0%, #f8f9fa 100%);
+}
+
+.search-card-rounded {
+    border-radius: 20px;
+}
+
+.search-input-left {
+    border-radius: 12px 0 0 12px;
+}
+
+.search-button-right {
+    border-radius: 0 12px 12px 0;
+}
+
+.animation-delay-1 {
+    animation-delay: 0.1s;
+}
+
+.animation-delay-2 {
+    animation-delay: 0.2s;
+}
+
+.product-image-wrapper {
+    position: relative;
+    overflow: hidden;
+    border-radius: 16px 16px 0 0;
+}
+
+.product-price-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(10px);
+    padding: 0.5rem 0.75rem;
+    border-radius: 20px;
+    font-weight: 700;
+    color: #6366f1;
+}
+
+.preview-remove-btn {
+    width: 30px;
+    height: 30px;
+    padding: 0;
+}
+
+.preview-thumb {
+    height: 150px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.phone-card-hidden {
+    display: none;
+}
+
+.table-col-image {
+    width: 80px;
+}
+
+.table-col-actions {
+    width: 200px;
+}
